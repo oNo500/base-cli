@@ -3,5 +3,8 @@ import { defineConfig } from 'tsdown'
 export default defineConfig({
   dts: true,
   exports: true,
-  // ...config options
+  platform: 'node',
+  banner: {
+    js: '#!/usr/bin/env node',
+  },
 })

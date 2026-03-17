@@ -1,9 +1,11 @@
 {
-  "name": "tsdown-starter",
+  "name": "base-cli",
   "type": "module",
   "version": "0.0.0",
-  "private": true,
-  "description": "A simple example library built by tsdown",
+  "description": "Interactive CLI starter template with Citty + @clack/prompts",
+  "bin": {
+    "base-cli": "./dist/index.mjs"
+  },
   "exports": {
     ".": "./dist/index.mjs",
     "./package.json": "./package.json"
@@ -13,10 +15,17 @@
   ],
   "scripts": {
     "build": "tsdown",
-    "dev": "tsdown --watch"
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.mjs"
   },
   "devDependencies": {
+    "@types/node": "^25.5.0",
     "tsdown": "^0.21.3",
+    "tsx": "^4.21.0",
     "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.1.0",
+    "citty": "^0.2.1"
   }
 }
